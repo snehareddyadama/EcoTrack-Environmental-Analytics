@@ -1,0 +1,131 @@
+measurement_id,city_name,station_name,pollutant,unit,measurement_value,measured_at,data_source,parameter_category
+13,Hyderabad,US Diplomatic Post: Hyderabad,pm25,µg/m³,76.7,2016-11-09 16:30:00,OpenAQ,Air Pollutant
+17,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",co,µg/m³,630.0,2018-02-22 03:00:00,OpenAQ,Air Pollutant
+16,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",pm25,µg/m³,53.0,2018-02-22 03:00:00,OpenAQ,Air Pollutant
+15,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",so2,µg/m³,8.4,2018-02-22 03:00:00,OpenAQ,Air Pollutant
+14,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",o3,µg/m³,30.0,2018-02-22 03:00:00,OpenAQ,Air Pollutant
+130,Hyderabad,Hyderabad,um003,particles/cm³,262.441,2025-07-07 05:00:00,OpenAQ,Environmental Parameter
+128,Hyderabad,Hyderabad,relativehumidity,%,34.3126,2025-07-07 05:00:00,OpenAQ,Environmental Parameter
+127,Hyderabad,Hyderabad,pm25,µg/m³,3.5434,2025-07-07 05:00:00,OpenAQ,Air Pollutant
+126,Hyderabad,Hyderabad,pm1,µg/m³,1.2832,2025-07-07 05:00:00,OpenAQ,Air Pollutant
+129,Hyderabad,Hyderabad,temperature,c,30.1547,2025-07-07 05:00:00,OpenAQ,Environmental Parameter
+53,Hyderabad,Hyderabad,pm25,µg/m³,43.0,2026-04-06 04:30:00,OpenAQ,Air Pollutant
+114,Hyderabad,"New Malakpet, Hyderabad - TSPCB",temperature,c,30.34,2026-06-23 11:15:00,OpenAQ,Environmental Parameter
+26,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",nox,ppb,12.8,2026-08-15 05:00:00,OpenAQ,Air Pollutant
+25,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",wind_direction,deg,309.0,2026-11-27 08:15:00,OpenAQ,Environmental Parameter
+24,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",wind_speed,m/s,0.0,2026-11-27 16:15:00,OpenAQ,Environmental Parameter
+21,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",relativehumidity,%,73.0,2026-11-27 16:15:00,OpenAQ,Environmental Parameter
+20,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",temperature,c,21.3,2026-11-27 16:15:00,OpenAQ,Environmental Parameter
+115,Hyderabad,"New Malakpet, Hyderabad - TSPCB",pm10,µg/m³,56.17,2026-12-28 11:30:00,OpenAQ,Air Pollutant
+116,Hyderabad,"New Malakpet, Hyderabad - TSPCB",pm25,µg/m³,24.37,2026-12-28 11:30:00,OpenAQ,Air Pollutant
+9,Hyderabad,"Zoo Park, Hyderabad - TSPCB",so2,µg/m³,0.2,2026-12-29 03:15:00,OpenAQ,Air Pollutant
+78,Hyderabad,"Somajiguda, Hyderabad - TSPCB",relativehumidity,%,55.98,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+77,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",co,µg/m³,520.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+73,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",wind_speed,m/s,1.04,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+76,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",so2,µg/m³,7.46,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+75,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",no2,µg/m³,14.44,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+79,Hyderabad,"Somajiguda, Hyderabad - TSPCB",o3,µg/m³,31.61,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+74,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",no,µg/m³,6.51,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+72,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",nox,ppb,21.69,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+66,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",pm25,µg/m³,26.19,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+70,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",o3,µg/m³,17.83,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+64,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",no,µg/m³,5.48,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+69,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",pm10,µg/m³,76.14,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+68,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",temperature,c,28.3,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+80,Hyderabad,"Somajiguda, Hyderabad - TSPCB",pm10,µg/m³,38.67,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+67,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",relativehumidity,%,48.31,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+63,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",co,µg/m³,600.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+71,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",wind_direction,deg,57.84,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+81,Hyderabad,"Somajiguda, Hyderabad - TSPCB",pm25,µg/m³,32.2,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+90,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",pm25,µg/m³,39.74,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+83,Hyderabad,"Somajiguda, Hyderabad - TSPCB",nox,ppb,31.68,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+101,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",no2,µg/m³,13.82,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+100,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",no,µg/m³,7.36,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+99,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",so2,µg/m³,11.86,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+98,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",wind_speed,m/s,6.95,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+97,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",wind_direction,deg,95.23,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+96,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",nox,ppb,20.87,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+95,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",relativehumidity,%,37.51,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+94,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",temperature,c,24.22,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+82,Hyderabad,"Somajiguda, Hyderabad - TSPCB",temperature,c,30.88,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+93,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",co,µg/m³,660.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+91,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",pm10,µg/m³,87.35,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+62,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",so2,µg/m³,9.83,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+89,Hyderabad,"Somajiguda, Hyderabad - TSPCB",so2,µg/m³,11.36,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+88,Hyderabad,"Somajiguda, Hyderabad - TSPCB",no2,µg/m³,16.29,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+87,Hyderabad,"Somajiguda, Hyderabad - TSPCB",no,µg/m³,11.45,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+86,Hyderabad,"Somajiguda, Hyderabad - TSPCB",co,µg/m³,810.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+85,Hyderabad,"Somajiguda, Hyderabad - TSPCB",wind_direction,deg,100.02,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+84,Hyderabad,"Somajiguda, Hyderabad - TSPCB",wind_speed,m/s,0.68,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+92,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",o3,µg/m³,29.43,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+61,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",wind_speed,m/s,0.7,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+65,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",no2,µg/m³,8.26,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+59,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",nox,ppb,13.56,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+37,Hyderabad,"Central University, Hyderabad - TSPCB",wind_speed,m/s,0.4,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+36,Hyderabad,"Central University, Hyderabad - TSPCB",pm10,µg/m³,22.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+35,Hyderabad,"Central University, Hyderabad - TSPCB",nox,ppb,6.4,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+34,Hyderabad,"Central University, Hyderabad - TSPCB",temperature,c,28.6,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+33,Hyderabad,"Central University, Hyderabad - TSPCB",wind_direction,deg,316.0,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+32,Hyderabad,"Central University, Hyderabad - TSPCB",pm25,µg/m³,15.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+31,Hyderabad,"Central University, Hyderabad - TSPCB",o3,µg/m³,18.4,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+30,Hyderabad,"Central University, Hyderabad - TSPCB",co,µg/m³,440.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+29,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",no2,µg/m³,3.2,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+28,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",no,µg/m³,1.5,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+27,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",so2,µg/m³,3.8,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+23,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",co,µg/m³,440.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+22,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",o3,µg/m³,6.7,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+60,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",wind_direction,deg,56.85,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+18,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",pm25,µg/m³,16.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+38,Hyderabad,"Central University, Hyderabad - TSPCB",so2,µg/m³,11.7,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+39,Hyderabad,"Central University, Hyderabad - TSPCB",relativehumidity,%,48.0,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+19,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",pm10,µg/m³,53.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+41,Hyderabad,"Central University, Hyderabad - TSPCB",no,µg/m³,1.2,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+58,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",relativehumidity,%,47.3,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+57,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",pm25,µg/m³,27.7,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+56,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",temperature,c,28.67,2026-12-29 08:15:00,OpenAQ,Environmental Parameter
+55,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",pm10,µg/m³,74.37,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+54,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",o3,µg/m³,38.37,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+40,Hyderabad,"Central University, Hyderabad - TSPCB",no2,µg/m³,12.0,2026-12-29 08:15:00,OpenAQ,Air Pollutant
+119,Hyderabad,"New Malakpet, Hyderabad - TSPCB",wind_speed,m/s,0.04,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+107,Hyderabad,"Kokapet, Hyderabad - TSPCB",nox,ppb,16.53,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+108,Hyderabad,"Kokapet, Hyderabad - TSPCB",wind_direction,deg,102.13,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+109,Hyderabad,"Kokapet, Hyderabad - TSPCB",wind_speed,m/s,0.34,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+110,Hyderabad,"Kokapet, Hyderabad - TSPCB",no,µg/m³,5.96,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+111,Hyderabad,"Kokapet, Hyderabad - TSPCB",so2,µg/m³,9.35,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+125,Hyderabad,"New Malakpet, Hyderabad - TSPCB",co,µg/m³,660.0,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+120,Hyderabad,"New Malakpet, Hyderabad - TSPCB",nox,ppb,19.93,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+124,Hyderabad,"New Malakpet, Hyderabad - TSPCB",no2,µg/m³,12.47,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+122,Hyderabad,"New Malakpet, Hyderabad - TSPCB",so2,µg/m³,10.75,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+121,Hyderabad,"New Malakpet, Hyderabad - TSPCB",wind_direction,deg,5.11,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+106,Hyderabad,"Kokapet, Hyderabad - TSPCB",o3,µg/m³,32.93,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+113,Hyderabad,"Kokapet, Hyderabad - TSPCB",no2,µg/m³,10.9,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+117,Hyderabad,"New Malakpet, Hyderabad - TSPCB",relativehumidity,%,69.55,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+118,Hyderabad,"New Malakpet, Hyderabad - TSPCB",o3,µg/m³,34.49,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+123,Hyderabad,"New Malakpet, Hyderabad - TSPCB",no,µg/m³,6.83,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+112,Hyderabad,"Kokapet, Hyderabad - TSPCB",co,µg/m³,500.0,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+105,Hyderabad,"Kokapet, Hyderabad - TSPCB",pm10,µg/m³,105.37,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+103,Hyderabad,"Kokapet, Hyderabad - TSPCB",temperature,c,26.77,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+42,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",nox,ppb,5.8,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+43,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",wind_direction,deg,47.0,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+44,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",wind_speed,m/s,1.1,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+45,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",pm25,µg/m³,15.0,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+46,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",relativehumidity,%,46.0,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+47,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",temperature,c,25.4,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+48,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",o3,µg/m³,13.7,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+104,Hyderabad,"Kokapet, Hyderabad - TSPCB",relativehumidity,%,55.85,2026-12-29 08:30:00,OpenAQ,Environmental Parameter
+50,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",co,µg/m³,240.0,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+49,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",no,µg/m³,0.8,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+51,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",no2,µg/m³,9.6,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+52,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",so2,µg/m³,4.4,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+102,Hyderabad,"Kokapet, Hyderabad - TSPCB",pm25,µg/m³,45.82,2026-12-29 08:30:00,OpenAQ,Air Pollutant
+6,Hyderabad,"Zoo Park, Hyderabad - TSPCB",wind_direction,deg,86.0,2026-12-29 08:45:00,OpenAQ,Environmental Parameter
+7,Hyderabad,"Zoo Park, Hyderabad - TSPCB",nox,ppb,13.6,2026-12-29 08:45:00,OpenAQ,Air Pollutant
+12,Hyderabad,"Zoo Park, Hyderabad - TSPCB",no2,µg/m³,9.4,2026-12-29 08:45:00,OpenAQ,Air Pollutant
+11,Hyderabad,"Zoo Park, Hyderabad - TSPCB",co,µg/m³,0.0,2026-12-29 08:45:00,OpenAQ,Air Pollutant
+10,Hyderabad,"Zoo Park, Hyderabad - TSPCB",no,µg/m³,2.5,2026-12-29 08:45:00,OpenAQ,Air Pollutant
+8,Hyderabad,"Zoo Park, Hyderabad - TSPCB",wind_speed,m/s,0.4,2026-12-29 08:45:00,OpenAQ,Environmental Parameter
+4,Hyderabad,"Zoo Park, Hyderabad - TSPCB",pm25,µg/m³,30.0,2026-12-29 08:45:00,OpenAQ,Air Pollutant
+3,Hyderabad,"Zoo Park, Hyderabad - TSPCB",temperature,c,23.8,2026-12-29 08:45:00,OpenAQ,Environmental Parameter
+2,Hyderabad,"Zoo Park, Hyderabad - TSPCB",relativehumidity,%,47.0,2026-12-29 08:45:00,OpenAQ,Environmental Parameter
+5,Hyderabad,"Zoo Park, Hyderabad - TSPCB",pm10,µg/m³,62.0,2026-12-29 08:45:00,OpenAQ,Air Pollutant
+1,Hyderabad,"Zoo Park, Hyderabad - TSPCB",o3,µg/m³,12.3,2026-12-29 08:45:00,OpenAQ,Air Pollutant

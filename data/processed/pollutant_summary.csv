@@ -1,0 +1,15 @@
+pollutant,unit,parameter_category,total_records,average_value,minimum_value,maximum_value
+co,µg/m³,Air Pollutant,11,500.0,0.0,810.0
+no,µg/m³,Air Pollutant,10,4.9590000000000005,0.8,11.45
+no2,µg/m³,Air Pollutant,10,11.038,3.2,16.29
+nox,ppb,Air Pollutant,10,16.286,5.8,31.68
+o3,µg/m³,Air Pollutant,11,24.16,6.7,38.37
+pm1,µg/m³,Air Pollutant,1,1.2832,1.2832,1.2832
+pm10,µg/m³,Air Pollutant,9,63.896666666666675,22.0,105.37
+pm25,µg/m³,Air Pollutant,14,32.018814285714285,3.5434,76.7
+relativehumidity,%,Environmental Parameter,11,51.164781818181815,34.3126,73.0
+so2,µg/m³,Air Pollutant,11,8.100909090909092,0.2,11.86
+temperature,c,Environmental Parameter,11,27.130427272727275,21.3,30.88
+um003,particles/cm³,Environmental Parameter,1,262.441,262.441,262.441
+wind_direction,deg,Environmental Parameter,10,117.518,5.11,316.0
+wind_speed,m/s,Environmental Parameter,10,1.165,0.0,6.95

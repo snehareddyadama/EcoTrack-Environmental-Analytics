@@ -1,0 +1,131 @@
+station_id,station_name,pollutant,unit,total_records,observations,first_reading,last_reading
+1,"Zoo Park, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 03:15:00,2026-12-29 03:15:00
+1,"Zoo Park, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+1,"Zoo Park, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:45:00,2026-12-29 08:45:00
+2,US Diplomatic Post: Hyderabad,pm25,µg/m³,1,1,2016-11-09 16:30:00,2016-11-09 16:30:00
+3,"Sanathnagar, Hyderabad - TSPCB",co,µg/m³,1,1,2018-02-22 03:00:00,2018-02-22 03:00:00
+3,"Sanathnagar, Hyderabad - TSPCB",o3,µg/m³,1,1,2018-02-22 03:00:00,2018-02-22 03:00:00
+3,"Sanathnagar, Hyderabad - TSPCB",pm25,µg/m³,1,1,2018-02-22 03:00:00,2018-02-22 03:00:00
+3,"Sanathnagar, Hyderabad - TSPCB",so2,µg/m³,1,1,2018-02-22 03:00:00,2018-02-22 03:00:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",nox,ppb,1,1,2026-08-15 05:00:00,2026-08-15 05:00:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-11-27 16:15:00,2026-11-27 16:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",temperature,c,1,1,2026-11-27 16:15:00,2026-11-27 16:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-11-27 08:15:00,2026-11-27 08:15:00
+4,"Bollaram Industrial Area, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-11-27 16:15:00,2026-11-27 16:15:00
+5,"Central University, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+5,"Central University, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+6,"Sanathnagar, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+6,"Sanathnagar, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+7,Hyderabad,pm25,µg/m³,1,1,2026-04-06 04:30:00,2026-04-06 04:30:00
+8,"ECIL Kapra, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+8,"ECIL Kapra, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+9,"Kompally Municipal Office, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+10,"Somajiguda, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:15:00,2026-12-29 08:15:00
+12,"Kokapet, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",temperature,c,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+12,"Kokapet, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",co,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",no,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",no2,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",nox,ppb,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",o3,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",pm10,µg/m³,1,1,2026-12-28 11:30:00,2026-12-28 11:30:00
+13,"New Malakpet, Hyderabad - TSPCB",pm25,µg/m³,1,1,2026-12-28 11:30:00,2026-12-28 11:30:00
+13,"New Malakpet, Hyderabad - TSPCB",relativehumidity,%,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",so2,µg/m³,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",temperature,c,1,1,2026-06-23 11:15:00,2026-06-23 11:15:00
+13,"New Malakpet, Hyderabad - TSPCB",wind_direction,deg,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+13,"New Malakpet, Hyderabad - TSPCB",wind_speed,m/s,1,1,2026-12-29 08:30:00,2026-12-29 08:30:00
+14,Hyderabad,pm1,µg/m³,1,1,2025-07-07 05:00:00,2025-07-07 05:00:00
+14,Hyderabad,pm25,µg/m³,1,1,2025-07-07 05:00:00,2025-07-07 05:00:00
+14,Hyderabad,relativehumidity,%,1,1,2025-07-07 05:00:00,2025-07-07 05:00:00
+14,Hyderabad,temperature,c,1,1,2025-07-07 05:00:00,2025-07-07 05:00:00
+14,Hyderabad,um003,particles/cm³,1,1,2025-07-07 05:00:00,2025-07-07 05:00:00

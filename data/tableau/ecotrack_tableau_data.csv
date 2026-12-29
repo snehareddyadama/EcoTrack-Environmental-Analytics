@@ -1,0 +1,131 @@
+city_name,state,station_id,station_name,latitude,longitude,sensor_id,pollutant,unit,measurement_id,measurement_value,measured_at
+Hyderabad,Telangana,2,US Diplomatic Post: Hyderabad,17.443464,78.47489,13,pm25,µg/m³,13,76.7,2016-11-09 16:30:00
+Hyderabad,Telangana,3,"Sanathnagar, Hyderabad - TSPCB",17.4232972,78.4746972,14,o3,µg/m³,14,30.0,2018-02-22 03:00:00
+Hyderabad,Telangana,3,"Sanathnagar, Hyderabad - TSPCB",17.4232972,78.4746972,15,so2,µg/m³,15,8.4,2018-02-22 03:00:00
+Hyderabad,Telangana,3,"Sanathnagar, Hyderabad - TSPCB",17.4232972,78.4746972,16,pm25,µg/m³,16,53.0,2018-02-22 03:00:00
+Hyderabad,Telangana,3,"Sanathnagar, Hyderabad - TSPCB",17.4232972,78.4746972,17,co,µg/m³,17,630.0,2018-02-22 03:00:00
+Hyderabad,Telangana,14,Hyderabad,17.492676,78.405394,126,pm1,µg/m³,126,1.2832,2025-07-07 05:00:00
+Hyderabad,Telangana,14,Hyderabad,17.492676,78.405394,127,pm25,µg/m³,127,3.5434,2025-07-07 05:00:00
+Hyderabad,Telangana,14,Hyderabad,17.492676,78.405394,128,relativehumidity,%,128,34.3126,2025-07-07 05:00:00
+Hyderabad,Telangana,14,Hyderabad,17.492676,78.405394,129,temperature,c,129,30.1547,2025-07-07 05:00:00
+Hyderabad,Telangana,14,Hyderabad,17.492676,78.405394,130,um003,particles/cm³,130,262.441,2025-07-07 05:00:00
+Hyderabad,Telangana,7,Hyderabad,17.38405,78.45636,53,pm25,µg/m³,53,43.0,2026-04-06 04:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,114,temperature,c,114,30.34,2026-06-23 11:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,26,nox,ppb,26,12.8,2026-08-15 05:00:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,25,wind_direction,deg,25,309.0,2026-11-27 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,20,temperature,c,20,21.3,2026-11-27 16:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,21,relativehumidity,%,21,73.0,2026-11-27 16:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,24,wind_speed,m/s,24,0.0,2026-11-27 16:15:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,115,pm10,µg/m³,115,56.17,2026-12-28 11:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,116,pm25,µg/m³,116,24.37,2026-12-28 11:30:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,9,so2,µg/m³,9,0.2,2026-12-29 03:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,18,pm25,µg/m³,18,16.0,2026-12-29 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,19,pm10,µg/m³,19,53.0,2026-12-29 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,22,o3,µg/m³,22,6.7,2026-12-29 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,23,co,µg/m³,23,440.0,2026-12-29 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,27,so2,µg/m³,27,3.8,2026-12-29 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,28,no,µg/m³,28,1.5,2026-12-29 08:15:00
+Hyderabad,Telangana,4,"Bollaram Industrial Area, Hyderabad - TSPCB",17.540891,78.358528,29,no2,µg/m³,29,3.2,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,30,co,µg/m³,30,440.0,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,31,o3,µg/m³,31,18.4,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,32,pm25,µg/m³,32,15.0,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,33,wind_direction,deg,33,316.0,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,34,temperature,c,34,28.6,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,35,nox,ppb,35,6.4,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,36,pm10,µg/m³,36,22.0,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,37,wind_speed,m/s,37,0.4,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,38,so2,µg/m³,38,11.7,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,39,relativehumidity,%,39,48.0,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,40,no2,µg/m³,40,12.0,2026-12-29 08:15:00
+Hyderabad,Telangana,5,"Central University, Hyderabad - TSPCB",17.460103,78.334361,41,no,µg/m³,41,1.2,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,54,o3,µg/m³,54,38.37,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,55,pm10,µg/m³,55,74.37,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,56,temperature,c,56,28.67,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,57,pm25,µg/m³,57,27.7,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,58,relativehumidity,%,58,47.3,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,59,nox,ppb,59,13.56,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,60,wind_direction,deg,60,56.85,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,61,wind_speed,m/s,61,0.7,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,62,so2,µg/m³,62,9.83,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,63,co,µg/m³,63,600.0,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,64,no,µg/m³,64,5.48,2026-12-29 08:15:00
+Hyderabad,Telangana,8,"ECIL Kapra, Hyderabad - TSPCB",17.470431,78.566959,65,no2,µg/m³,65,8.26,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,66,pm25,µg/m³,66,26.19,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,67,relativehumidity,%,67,48.31,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,68,temperature,c,68,28.3,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,69,pm10,µg/m³,69,76.14,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,70,o3,µg/m³,70,17.83,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,71,wind_direction,deg,71,57.84,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,72,nox,ppb,72,21.69,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,73,wind_speed,m/s,73,1.04,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,74,no,µg/m³,74,6.51,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,75,no2,µg/m³,75,14.44,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,76,so2,µg/m³,76,7.46,2026-12-29 08:15:00
+Hyderabad,Telangana,9,"Kompally Municipal Office, Hyderabad - TSPCB",17.544899,78.486949,77,co,µg/m³,77,520.0,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,78,relativehumidity,%,78,55.98,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,79,o3,µg/m³,79,31.61,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,80,pm10,µg/m³,80,38.67,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,81,pm25,µg/m³,81,32.2,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,82,temperature,c,82,30.88,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,83,nox,ppb,83,31.68,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,84,wind_speed,m/s,84,0.68,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,85,wind_direction,deg,85,100.02,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,86,co,µg/m³,86,810.0,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,87,no,µg/m³,87,11.45,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,88,no2,µg/m³,88,16.29,2026-12-29 08:15:00
+Hyderabad,Telangana,10,"Somajiguda, Hyderabad - TSPCB",17.417094,78.457437,89,so2,µg/m³,89,11.36,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,90,pm25,µg/m³,90,39.74,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,91,pm10,µg/m³,91,87.35,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,92,o3,µg/m³,92,29.43,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,93,co,µg/m³,93,660.0,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,94,temperature,c,94,24.22,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,95,relativehumidity,%,95,37.51,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,96,nox,ppb,96,20.87,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,97,wind_direction,deg,97,95.23,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,98,wind_speed,m/s,98,6.95,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,99,so2,µg/m³,99,11.86,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,100,no,µg/m³,100,7.36,2026-12-29 08:15:00
+Hyderabad,Telangana,11,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",17.429398,78.569354,101,no2,µg/m³,101,13.82,2026-12-29 08:15:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,42,nox,ppb,42,5.8,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,43,wind_direction,deg,43,47.0,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,44,wind_speed,m/s,44,1.1,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,45,pm25,µg/m³,45,15.0,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,46,relativehumidity,%,46,46.0,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,47,temperature,c,47,25.4,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,48,o3,µg/m³,48,13.7,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,49,no,µg/m³,49,0.8,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,50,co,µg/m³,50,240.0,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,51,no2,µg/m³,51,9.6,2026-12-29 08:30:00
+Hyderabad,Telangana,6,"Sanathnagar, Hyderabad - TSPCB",17.4559458,78.4332152,52,so2,µg/m³,52,4.4,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,102,pm25,µg/m³,102,45.82,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,103,temperature,c,103,26.77,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,104,relativehumidity,%,104,55.85,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,105,pm10,µg/m³,105,105.37,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,106,o3,µg/m³,106,32.93,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,107,nox,ppb,107,16.53,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,108,wind_direction,deg,108,102.13,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,109,wind_speed,m/s,109,0.34,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,110,no,µg/m³,110,5.96,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,111,so2,µg/m³,111,9.35,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,112,co,µg/m³,112,500.0,2026-12-29 08:30:00
+Hyderabad,Telangana,12,"Kokapet, Hyderabad - TSPCB",17.393559,78.339194,113,no2,µg/m³,113,10.9,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,117,relativehumidity,%,117,69.55,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,118,o3,µg/m³,118,34.49,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,119,wind_speed,m/s,119,0.04,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,120,nox,ppb,120,19.93,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,121,wind_direction,deg,121,5.11,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,122,so2,µg/m³,122,10.75,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,123,no,µg/m³,123,6.83,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,124,no2,µg/m³,124,12.47,2026-12-29 08:30:00
+Hyderabad,Telangana,13,"New Malakpet, Hyderabad - TSPCB",17.37206,78.50864,125,co,µg/m³,125,660.0,2026-12-29 08:30:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,1,o3,µg/m³,1,12.3,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,2,relativehumidity,%,2,47.0,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,3,temperature,c,3,23.8,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,4,pm25,µg/m³,4,30.0,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,5,pm10,µg/m³,5,62.0,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,6,wind_direction,deg,6,86.0,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,7,nox,ppb,7,13.6,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,8,wind_speed,m/s,8,0.4,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,10,no,µg/m³,10,2.5,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,11,co,µg/m³,11,0.0,2026-12-29 08:45:00
+Hyderabad,Telangana,1,"Zoo Park, Hyderabad - TSPCB",17.349694,78.451437,12,no2,µg/m³,12,9.4,2026-12-29 08:45:00
